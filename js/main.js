@@ -1104,9 +1104,7 @@
       
       if (typeof window.gtag === 'function') {
         window.gtag('event', 'conversion', {
-          'send_to': 'AW-18393340685/xnlqCMT43OIcEI220MJE',
-          'value': 1.0,
-          'currency': 'BRL'
+          'send_to': 'AW-18393340685/BrwyCOiam-McEI220MJE'
         });
       }
       
