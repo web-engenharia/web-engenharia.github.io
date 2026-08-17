@@ -8,6 +8,13 @@
   var GA_ID = 'G-YX5SDYB2M6';
   var consentKey = 'cookieConsentGiven';
 
+  window.gtag_report_conversion = function (url) {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+    return false;
+  };
+
   function loadGA() {
     if (window.gtagLoaded) return;
     window.gtagLoaded = true;
@@ -25,6 +32,22 @@
       analytics_storage: 'granted',
     });
     gtag('config', GA_ID);
+    gtag('config', 'AW-18393340685');
+
+    window.gtag_report_conversion = function (url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18393340685/xnlqCMT43OIcEI220MJE',
+        'value': 1.0,
+        'currency': 'BRL',
+        'event_callback': callback
+      });
+      return false;
+    };
   }
 
   function init() {

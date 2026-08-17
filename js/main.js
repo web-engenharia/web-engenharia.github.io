@@ -1101,6 +1101,15 @@
       var text = template;
 
       var url = 'https://wa.me/' + WHATSAPP_E164 + '?text=' + encodeURIComponent(text);
+      
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'conversion', {
+          'send_to': 'AW-18393340685/xnlqCMT43OIcEI220MJE',
+          'value': 1.0,
+          'currency': 'BRL'
+        });
+      }
+      
       window.open(url, '_blank', 'noopener,noreferrer');
     });
   }
