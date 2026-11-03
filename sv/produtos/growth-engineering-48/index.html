@@ -50,12 +50,17 @@
   </head>
   <body class="page-produtos bg-white font-sans text-brand-dark antialiased">
     <a href="#inicio" class="skip-link">Hoppa till innehåll</a>
-    <header class="no-blur-header sticky top-0 z-40 border-b border-brand-circuit/30 py-4" role="banner">
+    <header class="no-blur-header sticky top-0 z-40 border-b border-brand-circuit/30 bg-white/90 backdrop-blur py-4" role="banner">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">
         <a href="../../../" class="font-display text-lg font-semibold text-brand-dark">Web-Engenharia</a>
-        <nav class="flex flex-wrap items-center gap-3 text-sm font-medium" aria-label="Sekundär navigation">
-          <a href="../../" class="text-brand-mid hover:text-brand-dark">Produkter</a>
+        <nav class="hidden md:flex flex-wrap items-center gap-5 text-sm font-medium" aria-label="Huvudnavigation">
+          <a href="#problema-heading" class="text-brand-mid hover:text-brand-dark">Problemet</a>
+          <a href="#solucao-heading" class="text-brand-mid hover:text-brand-dark">Lösning</a>
+          <a href="#como-heading" class="text-brand-mid hover:text-brand-dark">Hur det fungerar</a>
+          <a href="#incluso-heading" class="text-brand-mid hover:text-brand-dark">Planer</a>
+          <a href="#faq-heading" class="text-brand-mid hover:text-brand-dark">FAQ</a>
           <a href="#contato" class="text-brand-mid hover:text-brand-dark">Kontakt</a>
+          <a href="../../" class="text-brand-mid hover:text-brand-dark">Produkter</a>
         </nav>
       </div>
     </header>
@@ -70,19 +75,24 @@
       </nav>
 
       <section class="product-hero-glow relative overflow-hidden rounded-3xl border border-brand-circuit/40 bg-brand-pulse/40 px-6 py-10 sm:px-10 sm:py-14" aria-labelledby="hero-heading">
-        <div class="max-w-4xl">
-          <div class="mb-5 flex items-center gap-3">
-            <span class="product-elite-dot" aria-hidden="true"></span>
-            <p class="text-xs font-bold uppercase tracking-widest text-brand-mid">Kontinuerlig linje · Digital auktoritet</p>
+        <div class="grid items-center gap-10 lg:grid-cols-2">
+          <div class="max-w-xl">
+            <div class="mb-5 flex items-center gap-3">
+              <span class="product-elite-dot" aria-hidden="true"></span>
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-mid">Kontinuerlig linje · Digital auktoritet</p>
+            </div>
+            <h1 id="hero-heading" class="font-display text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">Growth Engineering 48</h1>
+            <p class="mt-4 text-xl font-medium text-brand-mid sm:text-2xl">Kontinuerligt organisk positionering och digitalt auktoritetssystem.</p>
+            <p class="mt-4 text-brand-dark/80">Teknisk SEO-audit, optimerade landningssidor, månatliga ändringar och growth engineering-cykler. R$ 15.000 på 48 månader — 48x R$ 312,50.</p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap" aria-label="Primära åtgärder">
+              <a href="#contato" class="inline-flex min-h-[44px] w-full items-center justify-center rounded-xl bg-brand-dark px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-mid sm:w-auto sm:px-8">Boka positioneringsdiagnos</a>
+              <a href="../../#portfolio" class="inline-flex min-h-[44px] w-full items-center justify-center rounded-xl border-2 border-brand-mid px-6 py-3 text-sm font-bold text-brand-dark transition hover:bg-brand-pulse/50 sm:w-auto sm:px-8">Se portfölj</a>
+            </div>
+            <p class="mt-4 text-sm text-brand-dark/60">Initial diagnos av webbplats, marknad och organisk potential. Inget löfte om specifik sökposition.</p>
           </div>
-          <h1 id="hero-heading" class="font-display text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">Growth Engineering 48</h1>
-          <p class="mt-4 text-xl font-medium text-brand-mid sm:text-2xl">Kontinuerligt organisk positionering och digitalt auktoritetssystem.</p>
-          <p class="mt-4 max-w-3xl text-brand-dark/80">Teknisk SEO-audit, optimerade landningssidor, månatliga ändringar och growth engineering-cykler. R$ 15.000 på 48 månader — 48x R$ 312,50.</p>
-          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap" aria-label="Primära åtgärder">
-            <a href="#contato" class="inline-flex min-h-[44px] w-full items-center justify-center rounded-xl bg-brand-dark px-6 py-3 text-sm font-bold text-white transition hover:bg-brand-mid sm:w-auto sm:px-8">Boka positioneringsdiagnos</a>
-            <a href="../../#portfolio" class="inline-flex min-h-[44px] w-full items-center justify-center rounded-xl border-2 border-brand-mid px-6 py-3 text-sm font-bold text-brand-dark transition hover:bg-brand-pulse/50 sm:w-auto sm:px-8">Se portfölj</a>
+          <div class="relative">
+            <img src="../../../images/web-engenharia-og.png" alt="Web-Engenharia Growth Engineering 48" class="w-full rounded-2xl border border-brand-circuit/30 shadow-lg" loading="lazy" />
           </div>
-          <p class="mt-4 text-sm text-brand-dark/60">Initial diagnos av webbplats, marknad och organisk potential. Inget löfte om specifik sökposition.</p>
         </div>
       </section>
 
@@ -225,9 +235,35 @@
       </section>
     </main>
 
-    <footer class="border-t border-brand-circuit/30 bg-brand-dark py-8 text-brand-pulse/90">
-      <div class="mx-auto max-w-6xl px-4 text-sm sm:px-6">
-        <a href="../../../" class="hover:text-white">Hem</a> · <a href="../../" class="hover:text-white">Produkter</a> · <a href="#contato" class="hover:text-white">Kontakt</a>
+    <footer class="border-t border-brand-circuit/30 bg-brand-dark py-12 text-brand-pulse/90">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <a href="../../../" class="font-display text-lg font-semibold text-white">Web-Engenharia</a>
+            <p class="mt-3 text-sm text-brand-pulse/70 max-w-xs">Mjukvaruutveckling med själ och data. Elite-plattformar och moduler för att skala med AI och säkerhet.</p>
+          </div>
+          <div>
+            <h4 class="text-sm font-bold uppercase tracking-wide text-white/80 mb-3">Navigering</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a href="../../../" class="hover:text-white">Hem</a></li>
+              <li><a href="../../" class="hover:text-white">Produkter</a></li>
+              <li><a href="#contato" class="hover:text-white">Kontakt</a></li>
+              <li><a href="../../boutique-engenharia/" class="hover:text-white">Engineering Boutique</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-sm font-bold uppercase tracking-wide text-white/80 mb-3">Juridiskt</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a href="../../privacidade.html" class="hover:text-white">Sekretess</a></li>
+              <li><a href="../../cookies.html" class="hover:text-white">Cookies</a></li>
+              <li><a href="../../termos.html" class="hover:text-white">Villkor</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 border-t border-brand-circuit/30 pt-6 text-xs text-brand-pulse/60 flex flex-wrap gap-4 justify-between">
+          <span>© Web-Engenharia. Alla rättigheter förbehållna.</span>
+          <span>Growth Engineering 48 — Kontinuerlig linje</span>
+        </div>
       </div>
     </footer>
   </body>
