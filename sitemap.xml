@@ -800,6 +800,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://web-engenharia.com/artigos/programador-em-guaratuba-guia-contratacao.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://web-engenharia.com/artigos/programador-em-guaratuba-guia-contratacao.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web-engenharia.com/artigos/programador-em-guaratuba-guia-contratacao.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://web-engenharia.com/artigos/otp-elixir-escolha-aplicacoes-criticas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://web-engenharia.com/artigos/otp-elixir-escolha-aplicacoes-criticas.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://web-engenharia.com/en/artigos/otp-elixir-escolha-aplicacoes-criticas.html"/>
