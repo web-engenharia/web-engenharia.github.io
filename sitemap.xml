@@ -868,4 +868,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://web-engenharia.com/produtos/hub-empresas-parceiras/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://web-engenharia.com/produtos/hub-empresas-parceiras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://web-engenharia.com/produtos/hub-empresas-parceiras/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   </urlset>
